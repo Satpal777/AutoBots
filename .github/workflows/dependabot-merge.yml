@@ -26,7 +26,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           LOCK: pnpm-lock.yaml
           PROJECT: auto-bots
-          DOMAIN: autobots.satpal.cloud
+          DOMAIN: autobots.satpal.io
         run: |
           node --input-type=module <<'POLICY'
           // No checkout, artifacts, package installs or PR code in this job.
